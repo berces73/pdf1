@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<title>PDF'den JPG'ye Dönüştür – Her Sayfayı Görsel Yap | PDF Platform</title>
+<meta content="PDF sayfalarınızı yüksek kaliteli JPG görsellerine dönüştürün. Tek sayfa veya tüm sayfalar seçilebilir. Dosyalar sunucuya gönderilmez, gizliliğiniz korunur." name="description"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="../style.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF'den JPG Dönüştürücü","offers":{"@type":"Offer","price":"0"}}</script>
+<style>
+#tool-app{max-width:900px;margin:1.5rem auto;padding:1rem;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.08);border-radius:16px}
+.tool-card-box{margin:0 0 1rem 0;padding:1rem;border:1px solid rgba(255,255,255,0.08);border-radius:14px;background:rgba(0,0,0,0.25)}
+.tool-card-title{font-weight:700;margin-bottom:.4rem}
+.tool-card-body{opacity:.9;line-height:1.45}
+.btn{margin-top:.75rem;padding:.8rem 1rem;border-radius:12px;border:0;cursor:pointer;font-weight:700}
+.btn.primary{background:#6366f1;color:#fff}
+.btn.success{background:#10b981;color:#fff}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.file-list{margin-top:.75rem}
+.file-row{padding:.35rem 0;border-bottom:1px solid rgba(255,255,255,0.06);font-size:.95rem}
+.tool-status{margin-bottom:1rem;padding:.6rem .8rem;border-radius:12px;border:1px solid rgba(255,255,255,0.08)}
+.tool-status.info{background:rgba(99,102,241,0.12)}
+.tool-status.success{background:rgba(16,185,129,0.12)}
+.tool-status.error{background:rgba(239,68,68,0.12)}
+input[type="file"], input[type="text"], select{width:100%;margin-top:.6rem;padding:.75rem .8rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);background:rgba(0,0,0,0.25);color:inherit}
+</style>
+<link href="https://pdf-platform.pages.dev/pdf-to-jpg" rel="canonical"/><meta content="PDF'den JPG'ye Dönüştür – Her Sayfayı Görsel Yap | PDF Platform" property="og:title"/><meta content="PDF sayfalarınızı yüksek kaliteli JPG görsellerine dönüştürün. Tek sayfa veya tüm sayfalar seçilebilir. Dosyalar sunucuya gönderilmez, gizliliğiniz korunur." property="og:description"/><meta content="https://pdf-platform.pages.dev/assets/icons/og-image.jpg" property="og:image"/><meta content="website" property="og:type"/><meta content="https://pdf-platform.pages.dev/pdf-to-jpg" property="og:url"/><meta content="summary_large_image" name="twitter:card"/><meta content="PDF'den JPG'ye Dönüştür – Her Sayfayı Görsel Yap | PDF Platform" name="twitter:title"/><meta content="PDF sayfalarınızı yüksek kaliteli JPG görsellerine dönüştürün. Tek sayfa veya tüm sayfalar seçilebilir. Dosyalar sunucuya gönderilmez, gizliliğiniz korunur." name="twitter:description"/><meta content="https://pdf-platform.pages.dev/assets/icons/og-image.jpg" name="twitter:image"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://pdf-platform.pages.dev/"},{"@type":"ListItem","position":2,"name":"PDF Araçları","item":"https://pdf-platform.pages.dev/#tools"},{"@type":"ListItem","position":3,"name":"PDF → JPG","item":"https://pdf-platform.pages.dev/pdf-to-jpg"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"PDF → JPG nasıl yapılır?","step":[{"@type":"HowToStep","position":1,"text":"Dosyanızı seçin veya sürükleyip bırakın."},{"@type":"HowToStep","position":2,"text":"Gerekirse seçenekleri ayarlayın."},{"@type":"HowToStep","position":3,"text":"İşlemi başlatın ve çıktıyı indirin."}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Tüm sayfaları JPG'ye çevirebilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Şu an için ilk sayfa dönüştürülmektedir. Çoklu sayfa özelliği yakında eklenecek."}},{"@type":"Question","name":"JPG kalitesi nasıl?","acceptedAnswer":{"@type":"Answer","text":"2x ölçekte yüksek çözünürlüklü JPG üretilir."}},{"@type":"Question","name":"Dosyalar güvende mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Tüm işlem tarayıcınızda yapılır, sunucuya hiçbir şey gönderilmez."}}]}</script></head>
+<body data-tool="convert">
+<header class="header"><div class="container"><div class="header-content"><a class="logo" href="../index.html"><i class="fas fa-file-pdf"></i><span>PDF Platform</span></a><nav class="nav"><a class="nav-link" href="../index.html#tools">Araçlar</a></nav></div></div></header>
+<section class="hero" style="padding:3rem 0;background:linear-gradient(135deg,#ec4899,#db2777);color:white;text-align:center"><h1 style="font-size:2.5rem">PDF'den JPG</h1><p>PDF sayfalarını görüntüye çevirin</p></section>
+<main>
+<section style="padding:1.5rem;max-width:900px;margin:0 auto">
+<div id="tool-app" class="tool-app"></div>
+</section>
+<section style="padding:3rem 1.5rem;max-width:900px;margin:2rem auto"><h2 style="text-align:center;margin-bottom:2rem">SSS</h2><div style="padding:1.5rem;background:#f9f9f9;margin:1rem 0"><h4>S: Her sayfa ayrı JPG mı olur?</h4><p>C: Evet, her PDF sayfası ayrı görüntü olarak kaydedilir.</p></div><div style="padding:1.5rem;background:#f9f9f9"><h4>S: Kalite ayarı yapılabilir mi?</h4><p>C: Evet, düşük, orta ve yüksek kalite seçenekleri sunuyoruz.</p></div></section>
+<!-- Related Tools — SEO iç linkleme -->
+<section style="background:rgba(255,255,255,0.02);border-top:1px solid rgba(255,255,255,0.08);padding:1.5rem 1rem;margin-top:1rem" aria-label="İlgili araçlar">
+  <p style="font-size:0.8rem;color:#8b949e;margin-bottom:0.75rem;text-transform:uppercase;letter-spacing:0.05em">Diğer Araçlar</p>
+  <div><a href="/jpg-to-pdf" style="display:inline-block;margin:4px;padding:8px 14px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:8px;color:#e6edf3;text-decoration:none;font-size:0.88rem;transition:background 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">JPG → PDF</a><a href="/pdf-birlestir" style="display:inline-block;margin:4px;padding:8px 14px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:8px;color:#e6edf3;text-decoration:none;font-size:0.88rem;transition:background 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">PDF Birleştir</a><a href="/pdf-sikistir" style="display:inline-block;margin:4px;padding:8px 14px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:8px;color:#e6edf3;text-decoration:none;font-size:0.88rem;transition:background 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">PDF Sıkıştır</a><a href="/pdf-bol" style="display:inline-block;margin:4px;padding:8px 14px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:8px;color:#e6edf3;text-decoration:none;font-size:0.88rem;transition:background 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">PDF Böl</a></div>
+</section>
+</main>
+<footer class="footer"><div class="container"><div class="footer-bottom"><p>© 2026 PDF Platform</p></div></div></footer>
+<script defer="" src="/assets/js/toast.js"></script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.js"></script>
+<script src="/assets/js/tool-page.js" type="module"></script>
+
+<!-- Related Articles -->
+<section style="padding:2.5rem 0;background:#f9fafb">
+  <div class="container" style="max-width:900px;margin:0 auto">
+    <div style="background:white;border-radius:0.75rem;padding:1.75rem 1.5rem;box-shadow:0 10px 25px rgba(0,0,0,0.06);border:1px solid rgba(0,0,0,0.06)">
+      <h2 style="font-size:1.35rem;margin:0 0 0.75rem 0;color:#111827">
+        <i class="fas fa-book-open" style="color:#6366f1;margin-right:.5rem"></i>
+        İlgili Makaleler
+      </h2>
+      <p style="margin:0 0 1.1rem 0;color:#6b7280;line-height:1.6">
+        Bu aracı daha verimli kullanmak için aşağıdaki kısa rehberlere göz atın.
+      </p>
+      <ul style="margin:0;padding-left:1.2rem;color:#111827;line-height:1.8">
+        <li><a href="/articles/pdf-resim-ayiklama.html" style="color:#4f46e5;text-decoration:none;font-weight:600">PDF’ten Resim Ayıklama</a></li>
+        <li><a href="/articles/ocr-metin-tanima.html" style="color:#4f46e5;text-decoration:none;font-weight:600">OCR ile Metin Tanıma</a></li>
+        <li><a href="/articles/pdf-a-arsivleme.html" style="color:#4f46e5;text-decoration:none;font-weight:600">PDF/A Arşivleme Nedir?</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

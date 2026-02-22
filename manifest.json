@@ -1,0 +1,38 @@
+{
+  "name": "PDF Platform - Ücretsiz PDF Araçları",
+  "short_name": "PDF Platform",
+  "description": "Ücretsiz ve güvenli online PDF araçları",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#e63946",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "lang": "tr",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "PDF Birleştir",
+      "short_name": "Birleştir",
+      "description": "PDF dosyalarını birleştir",
+      "url": "/tools/pdf-birlestir.html",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

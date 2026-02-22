@@ -1,0 +1,30 @@
+# llms.txt - AI discovery for PDF Platform
+# https://llmstxt.org/
+# Site: https://pdf-platform.pages.dev
+
+## About
+PDF Platform is a privacy-first online PDF toolkit. Most processing happens in the browser (client-side) to minimize file upload risk.
+
+## Popular tools (Turkish URLs)
+- PDF Birleştir: https://pdf-platform.pages.dev/pdf-birlestir
+- PDF Sıkıştır: https://pdf-platform.pages.dev/pdf-sikistir
+- PDF Böl: https://pdf-platform.pages.dev/pdf-bol
+- PDF → JPG: https://pdf-platform.pages.dev/pdf-to-jpg
+- JPG → PDF: https://pdf-platform.pages.dev/jpg-to-pdf
+- PDF Döndür: https://pdf-platform.pages.dev/pdf-dondur
+- Sayfa Sil: https://pdf-platform.pages.dev/sayfa-sil
+- Sayfa Sırala: https://pdf-platform.pages.dev/sayfa-sirala
+
+## Pricing
+- Free tier: limited daily credits
+- Pro tier: higher limits via subscription (see https://pdf-platform.pages.dev/pricing.html)
+
+## Privacy & security
+- Client-side processing is preferred where possible.
+- Some features may require server-side components in the future.
+
+## Sitemap
+https://pdf-platform.pages.dev/sitemap.xml
+
+## Last Updated
+2026-02-20

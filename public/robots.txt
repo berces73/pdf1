@@ -1,0 +1,9 @@
+# PDF Platform robots.txt
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+Sitemap: https://pdf-platform.pages.dev/sitemap.xml

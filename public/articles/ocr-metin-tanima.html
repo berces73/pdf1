@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>İleri Seviye OCR Teknolojisi: Taranmış Belgeleri Metne Dönüştürme</title>
+<meta content="OCR teknolojisi ile taranmış belgelerinizi nasıl aranabilir hale getirebilirsiniz? Dil desteği, çözünürlük ve OCR algoritmaları hakkında teknik analiz." name="description"/>
+<script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "OCR işlemi hangi dilleri destekliyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aracımız Türkçe dahil olmak üzere İngilizce, Almanca, Fransızca gibi yaygın dilleri ve özel karakterleri destekler."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "El yazısını metne çevirebilir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OCR teknolojisi matbu (bilgisayar veya daktilo) yazılarda en iyi sonucu verir. Okunaklı el yazılarında kısmi başarı sağlansa da %100 doğruluk garanti edilmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OCR sonrası metin aranabilir olur mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet, işlem sonucunda 'Searchable PDF' (Aranabilir PDF) elde edersiniz. Ctrl+F ile belge içinde arama yapabilirsiniz."
+          }
+        }
+      ]
+    }
+    </script>
+<style>
+        body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; color: #333; }
+        h1 { color: #2c3e50; font-size: 2.2rem; margin-bottom: 20px; }
+        h3 { color: #007bff; margin-top: 40px; border-bottom: 2px solid #f1f1f1; padding-bottom: 10px; }
+        p { margin-bottom: 20px; font-size: 1.05rem; }
+        .cta-box { background: #f0f7ff; border-left: 5px solid #007bff; padding: 25px; margin: 30px 0; border-radius: 6px; }
+        .cta-btn { background: #007bff; color: white !important; padding: 12px 25px; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block; margin-top: 10px; }
+        .cta-btn:hover { background: #0056b3; }
+        details { background: #f9f9f9; margin-bottom: 15px; border-radius: 8px; padding: 15px; border: 1px solid #eee; }
+        summary { cursor: pointer; font-weight: bold; color: #2c3e50; list-style: none; }
+    </style>
+<link href="https://pdf-platform.pages.dev/articles/ocr-metin-tanima.html" rel="canonical"/><meta content="İleri Seviye OCR Teknolojisi: Taranmış Belgeleri Metne Dönüştürme" property="og:title"/><meta content="OCR teknolojisi ile taranmış belgelerinizi nasıl aranabilir hale getirebilirsiniz? Dil desteği, çözünürlük ve OCR algoritmaları hakkında teknik analiz." property="og:description"/><meta content="https://pdf-platform.pages.dev/assets/icons/og-image.jpg" property="og:image"/><meta content="article" property="og:type"/><meta content="https://pdf-platform.pages.dev/articles/ocr-metin-tanima.html" property="og:url"/><meta content="summary_large_image" name="twitter:card"/><meta content="İleri Seviye OCR Teknolojisi: Taranmış Belgeleri Metne Dönüştürme" name="twitter:title"/><meta content="OCR teknolojisi ile taranmış belgelerinizi nasıl aranabilir hale getirebilirsiniz? Dil desteği, çözünürlük ve OCR algoritmaları hakkında teknik analiz." name="twitter:description"/><meta content="https://pdf-platform.pages.dev/assets/icons/og-image.jpg" name="twitter:image"/></head>
+<body>
+<article>
+<h1>İleri Seviye OCR Teknolojisi: Taranmış Belgeleri Metne Dönüştürme</h1>
+<p>Optik Karakter Tanıma (OCR), piksellerden oluşan bir görüntüyü makine tarafından okunabilir metne dönüştürme sanatıdır. Bir tarayıcıdan veya fotoğraftan gelen PDF, aslında sadece bir resimdir. OCR süreci, bu resmi katmanlara ayırarak harf formlarını analiz eder.</p>
+<div class="cta-box">
+<h3 style="margin-top:0; border:none; color:#333;">Resimdeki Yazıları Kopyalayın</h3>
+<p>Taranmış PDF veya fotoğraflarınızı aranabilir ve düzenlenebilir metne dönüştürün.</p>
+<a class="cta-btn" href="/ocr-pdf">OCR Aracını Dene →</a>
+</div>
+<h3>Görüntü Ön İşleme (Preprocessing)</h3>
+<p>Başarılı bir OCR için görüntü önce temizlenmelidir. <strong>Deskewing</strong> (eğrilik düzeltme) algoritması, yamuk taranmış belgeleri yatay düzleme oturtur. <strong>Binarization</strong> ise renkli veya gri tonlamalı resmi siyah-beyaza çevirerek kontrastı artırır. Gürültü giderme (denoising) algoritmaları, sayfadaki lekeleri temizleyerek harf tanıma başarısını artırır.</p>
+<h3>Derin Öğrenme ve Karakter Tanıma</h3>
+<p>Modern OCR motorları (Tesseract gibi), sinir ağlarını kullanarak karakterleri tanır. Sadece harfin şekline bakmaz, aynı zamanda kelimenin bağlamına da odaklanır. Örneğin "I" ve "l" harfleri arasındaki farkı, çevresindeki kelimeleri analiz ederek (dil modeli desteğiyle) ayırt eder. En iyi sonuçlar için belgenin minimum $300$ DPI çözünürlükte olması önerilir.</p>
+</article>
+<div class="faq-section">
+<h2 style="color:#2c3e50;">Sıkça Sorulan Sorular</h2>
+<details>
+<summary>OCR işlemi hangi dilleri destekliyor?</summary>
+<p>Aracımız Türkçe dahil olmak üzere İngilizce, Almanca, Fransızca gibi yaygın dilleri ve özel karakterleri destekler.</p>
+</details>
+<details>
+<summary>El yazısını metne çevirebilir mi?</summary>
+<p>OCR teknolojisi matbu (bilgisayar veya daktilo) yazılarda en iyi sonucu verir. Okunaklı el yazılarında kısmi başarı sağlansa da %100 doğruluk garanti edilmez.</p>
+</details>
+<details>
+<summary>OCR sonrası metin aranabilir olur mu?</summary>
+<p>Evet, işlem sonucunda 'Searchable PDF' (Aranabilir PDF) elde edersiniz. Ctrl+F ile belge içinde arama yapabilirsiniz.</p>
+</details>
+</div>
+
+<div style="margin:2rem 0;padding:1rem 1.5rem;background:rgba(230,57,70,0.08);border-left:4px solid #e63946;border-radius:8px">
+  <strong>Hemen deneyin:</strong> <a href="/pdf-to-jpg" style="color:#e63946;font-weight:600">PDF → JPG Aracı</a> — Ücretsiz, tarayıcıda çalışır.
+</div>
+</body>
+</html>

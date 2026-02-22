@@ -1,0 +1,54 @@
+# wrangler.toml — PDF Platform
+# Deploy: wrangler pages deploy public --project-name pdf-platform
+
+name                   = "pdf-platform"
+compatibility_date     = "2026-02-20"
+pages_build_output_dir = "public"
+
+# ── Durable Object ────────────────────────────────────────────
+[[durable_objects.bindings]]
+name        = "CREDIT_COUNTER"
+class_name  = "CreditCounter"
+script_name = "pdf-platform"
+
+[[migrations]]
+tag         = "v1"
+new_classes = ["CreditCounter"]
+
+# ── D1 Database ───────────────────────────────────────────────
+# Oluştur: wrangler d1 create pdf-platform-db
+# Sonra id'yi buraya yaz:
+# [[d1_databases]]
+# binding      = "DB"
+# database_name = "pdf-platform-db"
+# database_id  = "YOUR-D1-DATABASE-ID"
+
+# ── KV Namespace (Stripe event idempotency fallback) ──────────
+# Oluştur: wrangler kv:namespace create PRO_KV
+# [[kv_namespaces]]
+# binding = "PRO_KV"
+# id      = "YOUR-KV-NAMESPACE-ID"
+
+# ── R2 Bucket (input + output dosyaları, 1h TTL) ─────────────
+# Oluştur: wrangler r2 bucket create pdf-platform-files
+# [[r2_buckets]]
+# binding     = "PDF_R2"
+# bucket_name = "pdf-platform-files"
+
+# ── Cron Trigger: KVKK cleanup — her saat ────────────────────
+# [triggers]
+# crons = ["0 * * * *"]
+
+# ── Secrets (wrangler secret put <NAME>) ─────────────────────
+# CLIENT_ID_SECRET      → openssl rand -base64 32
+# STRIPE_SECRET_KEY     → sk_live_...
+# STRIPE_WEBHOOK_SECRET → whsec_...
+# PROCESSOR_URL         → https://processor.yourdomain.com
+# PROCESSOR_SECRET      → openssl rand -hex 32
+
+[vars]
+ALLOWED_ORIGIN     = "https://pdfyeri.com"
+FREE_DAILY_CREDITS = "5"
+PRO_DAILY_CREDITS  = "200"
+JOB_TTL_SECONDS    = "3600"
+MAX_UPLOAD_MB      = "50"
